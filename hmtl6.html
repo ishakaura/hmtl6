@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Promise</title>
+</head>
+
+<body>
+
+    <h2>JavaScript Promise Example</h2>
+
+    <p id="output"></p>
+
+    <script>
+
+        // Create a Promise
+        let myPromise = new Promise(function(resolve, reject) {
+
+            let success = true;
+
+            if (success) {
+                resolve("Task completed successfully!");
+            } else {
+                reject("Task failed!");
+            }
+
+        });
+
+        // Handle Promise result
+        myPromise
+            .then(function(result) {
+                document.getElementById("output").innerHTML =
+                    result;
+            })
+            .catch(function(error) {
+                document.getElementById("output").innerHTML =
+                    error;
+            });
+
+    </script>
+
+</body>
+</html>
